@@ -1,0 +1,5 @@
+{
+  "name": "Yummy Express Checkout",
+  "description": "Food order checkout page with Razorpay payment integration.",
+  "requestFramePermissions": []
+}
